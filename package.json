@@ -64,7 +64,7 @@
     "puppeteer": "^1.20.0",
     "request-promise-native": "^1.0.7",
     "source-map-support": "^0.5.11",
-    "tmp": "0.0.31",
+    "tmp": "0.2.4",
     "ts-loader": "^1.0.0",
     "tslint": "^5.7.0",
     "typemoq": "^2.1.0",
